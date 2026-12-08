@@ -1,4 +1,4 @@
-**File:** GEOGRAFIA-MEDIA.md · **Percorso:** docs/GEOGRAFIA-MEDIA.md · **Revisione:** 10 · **Data:** 07/11/2026 · **Ora:** 20:55
+**File:** GEOGRAFIA-MEDIA.md · **Percorso:** docs/GEOGRAFIA-MEDIA.md · **Revisione:** 11 · **Data:** 08/12/2026 · **Ora:** 11:00
 
 ---
 
@@ -170,6 +170,7 @@ Le icone e i loghi applicativi non portano codici MediaCode.
 - Articolo 002: `BLOG-002-001` (copertina collaudo FAT)
 - Articolo 003: `BLOG-003-001` (copertina blueprint serbatoi), `BLOG-003-002` (figura 1, da TARATURE-026), `BLOG-003-003` (figura 2, da TARATURE-030) — prossimo libero `BLOG-003-004`
 - Articolo 004: `BLOG-004-001` (copertina imballaggio vino), `BLOG-004-002` (figura 1 bottiglie), `BLOG-004-003` (figura 2 scatola), `BLOG-004-004` (figura 3 flacone) — prossimo libero `BLOG-004-005`
+- Articolo 005: `BLOG-005-001` (copertina tecnico con tablet e recipiente), `BLOG-005-002` (figura 1 recipiente V-102), `BLOG-005-003` (figura 2 recipienti e tubazioni), `BLOG-005-004` (figura 3 lettura SDS), `BLOG-005-005` (figura 4 ricerca sostanza) — prossimo libero `BLOG-005-006`
 
 ---
 
